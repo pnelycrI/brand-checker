@@ -125,16 +125,25 @@ def check_apps(name):
     except Exception:
         out.append({"store": "Apple App Store", "error": f"search failed ({st})", "checked_at": at})
     st, body, _ = http("https://play.google.com/store/search?" + urllib.parse.urlencode({"q": name, "c": "apps", "hl": "en", "gl": "US"}))
-    seen = set()
-    for m in re.finditer(r'href="/store/apps/details\?id=([\w.]+)"[^>]*>.*?<span[^>]*>([^<]{1,80})</span>', body, re.S):
-        pid, title = m.group(1), m.group(2).strip()
-        if pid in seen:
+    ids = list(dict.fromkeys(re.findall(r'/store/apps/details\?id=([\w.]+)', body or "")))[:12]
+    if st != 200:
+        out.append({"store": "Google Play (US)", "error": f"couldn't confirm: search returned HTTP {st}", "checked_at": at})
+        return out
+    for pid in ids:  # the search page doesn't expose titles reliably, so read each app page's own title
+        st2, page, _ = http(f"https://play.google.com/store/apps/details?id={pid}&hl=en&gl=US")
+        m = re.search(r'<meta property="og:title" content="([^"]+)"', page or "") or re.search(r"<title>([^<]+)</title>", page or "")
+        if not m:
             continue
-        seen.add(pid)
-        if name.lower() in title.lower():
+        title = re.sub(r"\s*-\s*Apps on Google Play\s*$", "", html_unescape(m.group(1))).strip()
+        if re.sub(r"\W", "", title.lower()).startswith(re.sub(r"\W", "", name.lower())) or name.lower() in title.lower().split():
             out.append({"store": "Google Play (US)", "app": title, "exact": title.strip().lower() == name.lower(),
-                        "url": f"https://play.google.com/store/apps/details?id={pid}", "checked_at": at})
+                        "url": f"https://play.google.com/store/apps/details?id={pid}", "checked_at": NOW()})
     return out
+
+
+def html_unescape(x):
+    import html as _h
+    return _h.unescape(x)
 
 
 def check_uspto(name, size=50):
@@ -189,12 +198,14 @@ def to_md(rep):
         notes = [f"- {h['platform']}: {h['note']}" for h in r["handles"] if h.get("note")]
         L += ([""] + notes) if notes else []
         L.append("\n### App stores (same or similar name)")
-        apps = [a for a in r["apps"] if "app" in a]
+        apps = sorted([a for a in r["apps"] if "app" in a], key=lambda a: (not a["exact"], a["store"]))
+        errs = [a for a in r["apps"] if a.get("error")]
         if apps:
             L.append("| Store | App | Exact match | Checked (UTC) |\n|---|---|---|---|")
-            L += [f"| {a['store']} | [{a['app']}]({a['url']}) | {'yes' if a['exact'] else 'no'} | {a['checked_at']} |" for a in apps[:15]]
-        else:
+            L += [f"| {a['store']} | [{a['app']}]({a['url']}) | {'yes' if a['exact'] else 'no'} | {a['checked_at']} |" for a in apps[:25]]
+        elif not errs:
             L.append("No apps with this name found in the Apple App Store or Google Play (US).")
+        L += [f"- {a['store']}: {a['error']} (checked {a['checked_at']})" for a in errs]
         for t in r["trademarks"]:
             L.append(f"\n### Trademarks: {t['database']} (checked {t['checked_at']})")
             if t.get("error"):
