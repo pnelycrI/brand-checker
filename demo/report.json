@@ -1,0 +1,1068 @@
+[
+ {
+  "name": "Lumora",
+  "domains": [
+   {
+    "domain": "lumora.com",
+    "status": "taken",
+    "source": "RDAP",
+    "checked_at": "2026-12-27 13:06:16Z"
+   },
+   {
+    "domain": "lumora.io",
+    "status": "taken",
+    "source": "WHOIS whois.nic.io",
+    "checked_at": "2026-12-27 13:06:16Z"
+   },
+   {
+    "domain": "lumora.ai",
+    "status": "taken",
+    "source": "RDAP",
+    "checked_at": "2026-12-27 13:06:31Z"
+   }
+  ],
+  "handles": [
+   {
+    "platform": "github",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:32Z",
+    "status": "taken",
+    "method": "GitHub users API (200)"
+   },
+   {
+    "platform": "youtube",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:32Z",
+    "status": "taken",
+    "method": "youtube.com/@handle (200)"
+   },
+   {
+    "platform": "tiktok",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:32Z",
+    "status": "taken",
+    "method": "public profile page, statusCode=0",
+    "note": "TikTok has no official availability API. A 'not found' can also mean the handle is banned or reserved, so confirm in the TikTok app before deciding."
+   },
+   {
+    "platform": "instagram",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:32Z",
+    "status": "couldn't confirm",
+    "method": "https://www.instagram.com/lumora/ -> HTTP 429",
+    "note": "instagram has no public availability check and serves a login wall to unauthenticated requests. Not marked available. Confirm in the app's sign-up / change-username screen."
+   },
+   {
+    "platform": "x",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:33Z",
+    "status": "couldn't confirm",
+    "method": "https://x.com/lumora -> HTTP 200",
+    "note": "x has no public availability check and serves a login wall to unauthenticated requests. Not marked available. Confirm in the app's sign-up / change-username screen."
+   },
+   {
+    "platform": "reddit",
+    "handle": "lumora",
+    "checked_at": "2026-12-27 13:06:33Z",
+    "status": "couldn't confirm",
+    "method": "reddit API blocked (403)"
+   }
+  ],
+  "apps": [
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - AI Photo & Video",
+    "developer": "Khang Hoang",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-photo-video/id6756413290?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Video Maker",
+    "developer": "GORDES ZEOLIT MADENCILIK SANAYI VE TICARET ANONIM SIRKETI",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-video-maker/id6786191045?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Wallpaper Studio",
+    "developer": "Andrei Bogoslovskii",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-wallpaper-studio/id6787664807?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: AI Wallpapers",
+    "developer": "Vleo Tech Inc",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-wallpapers/id6791010336?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - Watch Dials",
+    "developer": "DABEA VENDING S.L.",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-watch-dials/id6755951733?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - Memory Orbs",
+    "developer": "\u8c6a \u674e",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-memory-orbs/id6762234329?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - AI Beauty Camera",
+    "developer": "JunSoft Mobile Inc.",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-beauty-camera/id1146301228?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Mindfulness & Purpose",
+    "developer": "MATTHEW JOSEPH LOCKAVITCH",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-mindfulness-purpose/id6760566733?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Crystal Identifier",
+    "developer": "Olnesta LTD",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-crystal-identifier/id6786641816?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - Couples Sync",
+    "developer": "Roderik Lagerweij",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-couples-sync/id6744573818?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora",
+    "developer": "LUMORA SYSTEMS PTY LTD",
+    "exact": true,
+    "url": "https://apps.apple.com/us/app/lumora/id6761401121?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora\u91d1\u9f0e",
+    "developer": "chengdu jinding times network technology company inc",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora%E9%87%91%E9%BC%8E/id6798189855?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora-Mood Tracker",
+    "developer": "QUANTUMIRL LIMITED",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-mood-tracker/id6758034548?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora",
+    "developer": "amir nageh",
+    "exact": true,
+    "url": "https://apps.apple.com/us/app/lumora/id6747189734?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Ocean of Light",
+    "developer": "Jimmy Eliasson",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ocean-of-light/id6844079544?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - AI Sleep & Mood",
+    "developer": "Hangzhou Original Innovation Technology Co.,Ltd.",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-sleep-mood/id6792300268?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: AI Photo Editor",
+    "developer": "Zeynep Toy",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-photo-editor/id6821735849?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Camera Roll Feed",
+    "developer": "Chongqing Keyuan Jisuan Information Technology Co., Ltd.",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-camera-roll-feed/id6825000420?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Flashlight",
+    "developer": "Samet YESILOT",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-flashlight/id6837405854?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Light & Mirror Puzzle",
+    "developer": "Mustafa Salim Erek",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-light-mirror-puzzle/id6801853863?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "AI Voice Mood Journal: Lumora",
+    "developer": "Burak Adiguzel",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/ai-voice-mood-journal-lumora/id6752776113?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora AI Wallpapers",
+    "developer": "NANBIS SOFTWARE TEKNOLOJI SEYAHAT VE TURIZM HIZMETLERI ANONIM SIRKETI",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-wallpapers/id6751835279?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Vintage Film Camera",
+    "developer": "Enes Gunumdogdu",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-vintage-film-camera/id6832055930?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora Player: IPTV Player",
+    "developer": "Ravikumar Chanrashekar",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-player-iptv-player/id6835957233?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Task & Mood Tracker - Lumora",
+    "developer": "Mohamed Ihab El assal",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/task-mood-tracker-lumora/id6751079924?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Astrophotography",
+    "developer": "Tigaroi Claudiu",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-astrophotography/id6778910572?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora Trekking",
+    "developer": "Luong Tran Duc",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-trekking/id6835507824?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Light Puzzles",
+    "developer": "Victor Dovgaliuc",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-light-puzzles/id6819600489?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: AI STEM Tutor & Study",
+    "developer": "Karishma Hiranandani",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-stem-tutor-study/id6838639213?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora VPN",
+    "developer": "KINGNIU LIMITED",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-vpn/id6841342624?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Photo Cleaner",
+    "developer": "Sinan Kara",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-photo-cleaner/id6829804768?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Sleep & Focus Sounds",
+    "developer": "Byoungho Kim",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-sleep-focus-sounds/id6782923804?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - Navigate AOX",
+    "developer": "Infinia Dental Inc",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-navigate-aox/id6796813762?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Metabolism Simulator",
+    "developer": "Ekin YILDIRIM",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-metabolism-simulator/id6782656261?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora: Set the Light Free",
+    "developer": "Haluk Aydin",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-set-the-light-free/id6848784443?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora Salon & Nail Scheduler",
+    "developer": "Marco Antonio de Oliveira Dutra",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-salon-nail-scheduler/id6804529811?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora - AI Study Focus",
+    "developer": "naoki kamata",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai-study-focus/id6787957678?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Apple App Store (US)",
+    "app": "Lumora.Ai",
+    "developer": "Lumora.Ai LLC",
+    "exact": false,
+    "url": "https://apps.apple.com/us/app/lumora-ai/id6788851277?uo=4",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora \u2013 Find New Matches",
+    "exact": false,
+    "url": "https://play.google.com/store/apps/details?id=com.usnea.lumora",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=ng.lumora.app",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=com.aegissoft.lumora",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=com.zabzu.lumora",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=com.polargames.lumora",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=vn.com.cybertech.lumora",
+    "checked_at": "2026-12-27 13:06:33Z"
+   },
+   {
+    "store": "Google Play (US)",
+    "app": "Lumora",
+    "exact": true,
+    "url": "https://play.google.com/store/apps/details?id=com.lumora.photographers",
+    "checked_at": "2026-12-27 13:06:33Z"
+   }
+  ],
+  "trademarks": [
+   {
+    "database": "USPTO Trademark Search (tmsearch.uspto.gov)",
+    "checked_at": "2026-12-27 13:06:34Z",
+    "marks": [
+     {
+      "mark": "LUMORA",
+      "serial": "99114870",
+      "registration": "8084352",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "CAMELLIA JEWELRY INC. (CORPORATION; New York, USA)",
+      "classes": [
+       "IC 014"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99114870&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99238076",
+      "registration": "8115985",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Lumora Wealth Management LLC (LIMITED LIABILITY COMPANY; Massachusetts, USA)",
+      "classes": [
+       "IC 036"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99238076&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99685674",
+      "registration": null,
+      "status": "NOTICE OF ALLOWANCE - ISSUED",
+      "live": true,
+      "owner": "INFINITY X1 LLC (LIMITED LIABILITY COMPANY; Nevada, USA)",
+      "classes": [
+       "IC 011"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99685674&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99426672",
+      "registration": null,
+      "status": "REPORT COMPLETED SUSPENSION CHECK - CASE STILL SUSPENDED",
+      "live": true,
+      "owner": "Furqan Khawar (INDIVIDUAL; USA)",
+      "classes": [
+       "IC 003"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99426672&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99434887",
+      "registration": null,
+      "status": "FIRST EXTENSION - GRANTED",
+      "live": true,
+      "owner": "Waterbox USA, LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+      "classes": [
+       "IC 011"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99434887&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "50170871",
+      "registration": null,
+      "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER",
+      "live": true,
+      "owner": "Intex Marketing Ltd. (CORPORATION; Virgin Islands, British)",
+      "classes": [
+       "IC 011"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=50170871&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99077344",
+      "registration": "8590645",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Sue Commerce LLC (LIMITED LIABILITY COMPANY; Utah, USA)",
+      "classes": [
+       "IC 005"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99077344&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99386696",
+      "registration": "8220687",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Rwazi Inc (CORPORATION; Delaware, USA)",
+      "classes": [
+       "IC 042"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99386696&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "98719851",
+      "registration": "7943692",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Shenzhen SKE Technology Co., Ltd. (limited company (ltd.); China)",
+      "classes": [
+       "IC 034"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98719851&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99094332",
+      "registration": null,
+      "status": "REPORT COMPLETED SUSPENSION CHECK - CASE STILL SUSPENDED",
+      "live": true,
+      "owner": "The Moorings, Inc. (CORPORATION; Florida, USA)",
+      "classes": [
+       "IC 043",
+       "IC 044",
+       "IC 041",
+       "IC 045"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99094332&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99437749",
+      "registration": null,
+      "status": "NOTICE OF ALLOWANCE - ISSUED",
+      "live": true,
+      "owner": "Rolling Hills Vineyard, LLC (LIMITED LIABILITY COMPANY; Idaho, USA)",
+      "classes": [
+       "IC 033"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99437749&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "98916669",
+      "registration": null,
+      "status": "ABANDONED - NO STATEMENT OF USE FILED",
+      "live": false,
+      "owner": "DKO Wholesale LLC (LIMITED LIABILITY COMPANY; Wyoming, USA)",
+      "classes": [
+       "IC 003"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98916669&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "99118498",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "LINGLING HE (INDIVIDUAL; China)",
+      "classes": [
+       "IC 014"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99118498&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "98129522",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Lumora Inc. (CORPORATION; DELAWARE, USA)",
+      "classes": [
+       "IC 009"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98129522&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "86246917",
+      "registration": "4765625",
+      "status": "CANCELLED - SECTION 8",
+      "live": false,
+      "owner": "Echospawn Studios (LIMITED LIABILITY COMPANY; FLORIDA, USA)",
+      "classes": [
+       "IC 009"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=86246917&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "98129531",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Lumora Inc. (CORPORATION; DELAWARE, USA)",
+      "classes": [
+       "IC 044"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98129531&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA",
+      "serial": "98129530",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Lumora Inc. (CORPORATION; DELAWARE, USA)",
+      "classes": [
+       "IC 041"
+      ],
+      "similarity": 1.0,
+      "identical": true,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98129530&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMVORA",
+      "serial": "99080405",
+      "registration": "8011295",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Siu Shong Tsang (INDIVIDUAL; China)",
+      "classes": [
+       "IC 010"
+      ],
+      "similarity": 0.92,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99080405&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "ULUMORA",
+      "serial": "99142799",
+      "registration": null,
+      "status": "REPORT COMPLETED SUSPENSION CHECK - CASE STILL SUSPENDED",
+      "live": true,
+      "owner": "Guangzhou Weiweidora Trading Co., Ltd (LIMITED LIABILITY COMPANY; China)",
+      "classes": [
+       "IC 003"
+      ],
+      "similarity": 0.92,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99142799&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMORA MD",
+      "serial": "99697445",
+      "registration": null,
+      "status": "SUSPENSION LETTER - MAILED",
+      "live": true,
+      "owner": "Blue Skies MD LLC (LIMITED LIABILITY COMPANY; Delaware, USA)",
+      "classes": [
+       "IC 035",
+       "IC 009",
+       "IC 044",
+       "IC 005"
+      ],
+      "similarity": 0.86,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99697445&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "88702780",
+      "registration": "6694699",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Lumira Co Pty Ltd (proprietary limited company (p/l or pty. ltd.); AUSTRALIA)",
+      "classes": [
+       "IC 003"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=88702780&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMARA",
+      "serial": "98777797",
+      "registration": "8171222",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Meliora Group LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+      "classes": [
+       "IC 020"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=98777797&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUXORA",
+      "serial": "99469045",
+      "registration": null,
+      "status": "NOTICE OF ALLOWANCE - ISSUED",
+      "live": true,
+      "owner": "Thomas Sant (INDIVIDUAL; USA)",
+      "classes": [
+       "IC 037"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99469045&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LAMORA",
+      "serial": "99544956",
+      "registration": "8427913",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "CFL Holding Limited (LIMITED LIABILITY COMPANY; Hong Kong)",
+      "classes": [
+       "IC 019"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99544956&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "99575984",
+      "registration": null,
+      "status": "NOTICE OF ALLOWANCE - ISSUED",
+      "live": true,
+      "owner": "Ali Baharikhoob (INDIVIDUAL; USA)",
+      "classes": [
+       "IC 016"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99575984&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "JUMORA",
+      "serial": "99160028",
+      "registration": "8058406",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Danyang Lucky Star E-commerce Co., Ltd (Limited Company; China)",
+      "classes": [
+       "IC 025"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99160028&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "FUMORA",
+      "serial": "99604128",
+      "registration": "8378527",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "DZ1 LLC (LIMITED LIABILITY COMPANY; Texas, USA)",
+      "classes": [
+       "IC 025"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99604128&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LEMORA",
+      "serial": "99834257",
+      "registration": null,
+      "status": "PUBLISHED FOR OPPOSITION",
+      "live": true,
+      "owner": "Mackenzie Investment LLC (LIMITED LIABILITY COMPANY; Delaware, USA)",
+      "classes": [
+       "IC 005"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99834257&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LEMORA",
+      "serial": "88715886",
+      "registration": "6191419",
+      "status": "REGISTERED",
+      "live": true,
+      "owner": "Globe Union Industrial Corp. (CORPORATION; TAIWAN)",
+      "classes": [
+       "IC 011"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=88715886&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "HC LUMORA",
+      "serial": "99420594",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Health Compass, LLC (LIMITED LIABILITY COMPANY; California, USA)",
+      "classes": [
+       "IC 044"
+      ],
+      "similarity": 0.86,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99420594&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "99405967",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Kami Renee Pellerin (INDIVIDUAL; USA)",
+      "classes": [
+       "IC 042"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=99405967&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "75904292",
+      "registration": "2465372",
+      "status": "CANCELLED - SECTION 8",
+      "live": false,
+      "owner": "Fine Print, Inc. (CORPORATION; COLORADO, USA)",
+      "classes": [
+       "IC 016"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=75904292&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMERA",
+      "serial": "76042788",
+      "registration": null,
+      "status": "ABANDONED - NO STATEMENT OF USE FILED",
+      "live": false,
+      "owner": "Eli Lilly and Company (CORPORATION; INDIANA, USA)",
+      "classes": [
+       "IC 005"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=76042788&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "76691506",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Remicalm LLC (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+      "classes": [
+       "IC 010"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=76691506&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMIRA",
+      "serial": "79170144",
+      "registration": "5319135",
+      "status": "IR CANCELLED; US REGISTRATION CANCELLED",
+      "live": false,
+      "owner": "Lumira Co Pty Ltd (PROPRIETARY LIMITED COMPANY; AUSTRALIA)",
+      "classes": [
+       "IC 004",
+       "IC 003"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=79170144&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "ZUMORA",
+      "serial": "77405520",
+      "registration": "3505107",
+      "status": "CANCELLED - SECTION 8",
+      "live": false,
+      "owner": "ARCADIA FARMS, LLC (LIMITED LIABILITY COMPANY; NORTH CAROLINA, USA)",
+      "classes": [
+       "IC 032"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=77405520&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMERA",
+      "serial": "78097833",
+      "registration": null,
+      "status": "ABANDONED - NO STATEMENT OF USE FILED",
+      "live": false,
+      "owner": "Syngenta Participations AG (CORPORATION; SWITZERLAND)",
+      "classes": [
+       "IC 005",
+       "IC 001"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=78097833&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUMERA",
+      "serial": "78397877",
+      "registration": "2997415",
+      "status": "CANCELLED - SECTION 8",
+      "live": false,
+      "owner": "Lumera Corporation (CORPORATION; WASHINGTON, USA)",
+      "classes": [
+       "IC 009"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=78397877&caseType=SERIAL_NO&searchType=statusSearch"
+     },
+     {
+      "mark": "LUXORA",
+      "serial": "86214280",
+      "registration": null,
+      "status": "ABANDONED-FAILURE TO RESPOND OR LATE RESPONSE",
+      "live": false,
+      "owner": "Syntek Global Inc. (CORPORATION; UTAH, USA)",
+      "classes": [
+       "IC 003",
+       "IC 005"
+      ],
+      "similarity": 0.83,
+      "identical": false,
+      "url": "https://tsdr.uspto.gov/#caseNumber=86214280&caseType=SERIAL_NO&searchType=statusSearch"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "zqxvbrand",
+  "domains": [
+   {
+    "domain": "zqxvbrand.com",
+    "status": "available",
+    "source": "WHOIS whois.verisign-grs.com",
+    "checked_at": "2026-12-27 13:06:35Z"
+   },
+   {
+    "domain": "zqxvbrand.io",
+    "status": "available",
+    "source": "WHOIS whois.nic.io",
+    "checked_at": "2026-12-27 13:06:35Z"
+   },
+   {
+    "domain": "zqxvbrand.ai",
+    "status": "available",
+    "source": "WHOIS whois.nic.ai",
+    "checked_at": "2026-12-27 13:06:35Z"
+   }
+  ],
+  "handles": [
+   {
+    "platform": "github",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:36Z",
+    "status": "available",
+    "method": "GitHub users API (404)"
+   },
+   {
+    "platform": "youtube",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:36Z",
+    "status": "available",
+    "method": "youtube.com/@handle (404)"
+   },
+   {
+    "platform": "tiktok",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:36Z",
+    "status": "available",
+    "method": "public profile page, statusCode=10221",
+    "note": "TikTok has no official availability API. A 'not found' can also mean the handle is banned or reserved, so confirm in the TikTok app before deciding."
+   },
+   {
+    "platform": "instagram",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:37Z",
+    "status": "couldn't confirm",
+    "method": "https://www.instagram.com/zqxvbrand/ -> HTTP 429",
+    "note": "instagram has no public availability check and serves a login wall to unauthenticated requests. Not marked available. Confirm in the app's sign-up / change-username screen."
+   },
+   {
+    "platform": "x",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:37Z",
+    "status": "couldn't confirm",
+    "method": "https://x.com/zqxvbrand -> HTTP 200",
+    "note": "x has no public availability check and serves a login wall to unauthenticated requests. Not marked available. Confirm in the app's sign-up / change-username screen."
+   },
+   {
+    "platform": "reddit",
+    "handle": "zqxvbrand",
+    "checked_at": "2026-12-27 13:06:37Z",
+    "status": "couldn't confirm",
+    "method": "reddit API blocked (403)"
+   }
+  ],
+  "apps": [],
+  "trademarks": [
+   {
+    "database": "USPTO Trademark Search (tmsearch.uspto.gov)",
+    "checked_at": "2026-12-27 13:06:38Z",
+    "marks": []
+   }
+  ]
+ }
+]
